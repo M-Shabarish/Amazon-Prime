@@ -2,24 +2,25 @@
 Amazon Prime Dashboard (Power BI): Built an interactive dashboard to analyze Prime Video content by genre, country, ratings, and release trends, enabling quick insights into catalog distribution and audience preferences.
 
 ## Dashboard Highlights
-- **Total Workforce:** 1470 employees  
-- **Attrition Cases:** 238 (16.1% of total)  
-- **Average Employee Age:** 37 years  
-- **Average Tenure:** 7 years  
+- **Content Overview:** Movies vs. TV Shows distribution.
+- **Genre Insights:** Most popular genres across regions.
+- **Geographical Distribution:** Titles available by countries.
+- **Release Trends:** Growth of Prime catalog over time.
+- **Content Ratings:** Breakdown by maturity ratings (e.g., 13+, 16+, R).
+- **Duration Analysis:** Average runtime of movies and TV shows.
 
 **Key Findings**
-- New joiners are the most vulnerable – **59 employees left in their first year**.  
-- The **25–35 age group** shows the highest turnover, highlighting a critical retention challenge.  
-- **Laboratory Technicians (62)** and **Sales Executives (58)** face the highest attrition.  
-- Employees from **Life Sciences (37%)** and **Medical (26%)** backgrounds form the largest share of attrition.  
-- Male attrition is notably higher than female.  
-
+- **Movies** dominate the catalog compared to **TV shows**.
+- Strong representation in Drama, Comedy, and International categories.
+- Majority of content released after 2010, showing **rapid expansion**.
+- **India, USA, and UK** contribute the largest share of Prime content.
+- Most shows and movies fall under family-friendly ratings (13+ and TV-14).
 
 ## 🛠️ Tools Used
 - **Power BI** – interactive dashboards and storytelling with data  
-- **HR Analytics Dataset** – cleaned and modeled for insights
+- **Amazon Prime Titles** – cleaned and modeled for insights
 
 ##  Repository Structure
-- `HR Analytical Dashboard.pbix` → Power BI dashboard file  
-- `HR_Analytics.csv` → Dataset used for this project  
+- `Amazon Prime.pbix` → Power BI dashboard file  
+- `Amazon_Prime_titles.csv` → Dataset used for this project  
 - `README.md` → Documentation  
